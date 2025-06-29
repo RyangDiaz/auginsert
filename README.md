@@ -1,10 +1,15 @@
-# AugInsert: Learning Robust Visual-Force Policies via Data Augmentation for Object Assembly Tasks
+<div align="center">
+  <h1>AugInsert: Learning Robust Visual-Force Policies via Data Augmentation for Object Assembly Tasks</h2>
 
-**Ryan Diaz<sup>1</sup>, Adam Imdieke<sup>1</sup>, Vivek Veeriah<sup>2</sup>, and Karthik Desingh<sup>1</sup>**
+  <h4>Ryan Diaz<sup>1</sup>, Adam Imdieke<sup>1</sup>, Vivek Veeriah<sup>2</sup>, and Karthik Desingh<sup>1</sup></h4>
 
-University of Minnesota<sup>1</sup>, Google DeepMind<sup>2</sup>
+  <p>University of Minnesota<sup>1</sup>, Google DeepMind<sup>2</sup></p>
 
-[**[Paper]**](https://arxiv.org/pdf/2410.14968) &ensp; [**[Video]**](https://www.youtube.com/watch?v=UTA7sefgs2o&t=1s) &ensp; [**[Project Page]**](https://rpm-lab-umn.github.io/auginsert/) 
+  [**[Paper]**](https://arxiv.org/pdf/2410.14968) &ensp; [**[Video]**](https://www.youtube.com/watch?v=UTA7sefgs2o&t=1s) &ensp; [**[Project Page]**](https://rpm-lab-umn.github.io/auginsert/) 
+  
+</div>
+
+## Overview
 
 This repository contains code for data collection, data augmentation, policy training, and policy evaluation on our object assembly task. Our work builds off of and 
 borrows code from the [**Robosuite**](https://github.com/ARISE-Initiative/robosuite) and [**Robomimic**](https://github.com/ARISE-Initiative/robomimic) repositories, and we are grateful for their provided open-sourced resources.
@@ -97,3 +102,16 @@ To train a policy using a collected dataset of extracted observations, use the `
 To evaluate a trained policy on a subset of task variations, use the `robomimic/scripts/ctb_rollout.py` script. For an example command, refer to `Step 3` of the `pipeline_helper.sh` file. Note that the task variation arguments detailed in the [Extracting Observations](#extracting-augmented-observations) section also applies here. 
 
 You can also visualize attention maps during rollouts (as was done in a supplemental experiment shown on the website) by adding the `--visualize_attns` flag.
+
+---
+
+## Reference
+If you find this project useful, consider citing our work:
+```bibtex
+@inproceedings{diaz2025auginsert,
+  title={AugInsert: Learning Robust Visual-Force Policies via Data Augmentation for Object Assembly Tasks},
+  author={Diaz, Ryan and Imdieke, Adam and Veeriah, Vivek and Desingh, Karthik},
+  booktitle={IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  year={2025}
+}
+```
